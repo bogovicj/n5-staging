@@ -12,6 +12,7 @@
 
   <modules>
     <module>n5</module>
+    <module>n5-factory-spi</module>
     <module>n5-imglib2</module>
     <module>n5-aws-s3</module>
     <module>n5-blosc</module>
@@ -19,6 +20,7 @@
     <module>n5-hdf5</module>
     <module>n5-zarr</module>
     <module>n5-zstandard</module>
+    <module>n5-factory</module>
     <module>n5-universe</module>
     <module>n5-ij</module>
     <module>n5-viewer</module>
