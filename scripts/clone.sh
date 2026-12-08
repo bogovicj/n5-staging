@@ -1,12 +1,23 @@
 #!/bin/bash
 
-org="saalfeldlab"
-repos="n5  n5-aws-s3 n5-blosc n5-google-cloud n5-ij n5-imglib2 n5-hdf5 n5-viewer n5-universe n5-zarr"
+# usage: scripts/clone.sh   (clones into the current directory)
 
-for r in $repos
+repos=(
+    saalfeldlab/n5
+    saalfeldlab/n5-aws-s3
+    saalfeldlab/n5-blosc
+    saalfeldlab/n5-google-cloud
+    saalfeldlab/n5-ij
+    saalfeldlab/n5-imglib2
+    saalfeldlab/n5-hdf5
+    saalfeldlab/n5-viewer
+    saalfeldlab/n5-universe
+    saalfeldlab/n5-zarr
+    JaneliaSciComp/n5-zstandard
+)
+
+for r in "${repos[@]}"
 do
-    echo $r
-    gh repo clone ${org}/$r
+    echo "$r"
+    git clone "git@github.com:${r}.git"
 done
-
-gh repo clone JaneliaSciComp/n5-zstandard
