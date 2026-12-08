@@ -1,7 +1,7 @@
 [submodule "n5"]
 	path = n5
 	url = git@github.com:saalfeldlab/n5.git
-	branch = keyvalueroot
+	branch = dev-4.0.4-alpha
 [submodule "n5-aws-s3"]
 	path = n5-aws-s3
 	url = git@github.com:saalfeldlab/n5-aws-s3.git
