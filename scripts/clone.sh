@@ -13,6 +13,8 @@ repos=(
     saalfeldlab/n5-viewer
     saalfeldlab/n5-universe
     saalfeldlab/n5-zarr
+    saalfeldlab/n5-factory
+    saalfeldlab/n5-factory-spi
     JaneliaSciComp/n5-zstandard
 )
 
