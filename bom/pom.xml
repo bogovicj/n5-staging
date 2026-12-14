@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- Inherit pom-scijava so its enforcer rules and third-party version
+       management apply when pombast builds its mega-melt project. -->
+  <parent>
+    <groupId>org.scijava</groupId>
+    <artifactId>pom-scijava</artifactId>
+    <version>45.1.0</version>
+    <relativePath />
+  </parent>
+
+  <groupId>org.janelia.saalfeldlab</groupId>
+  <artifactId>n5-bom</artifactId>
+  <version>0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+  <name>N5 BOM</name>
+  <description>Bill of materials for the N5 artifacts, used by pombast.</description>
+
+  <url>https://github.com/saalfeldlab/n5</url>
+  <inceptionYear>2017</inceptionYear>
+  <organization>
+    <name>Saalfeld Lab</name>
+    <url>http://saalfeldlab.janelia.org/</url>
+  </organization>
+  <licenses>
+    <license>
+      <name>Simplified BSD License</name>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>axtimwalde</id>
+      <name>Stephan Saalfeld</name>
+      <url>http://imagej.net/User:Saalfeld</url>
+      <roles>
+        <role>founder</role>
+        <role>lead</role>
+        <role>maintainer</role>
+      </roles>
+    </developer>
+    <developer>
+      <id>bogovicj</id>
+      <name>John Bogovic</name>
+      <url>http://imagej.net/User:Bogovic</url>
+      <roles>
+        <role>lead</role>
+        <role>maintainer</role>
+      </roles>
+    </developer>
+  </developers>
+  <contributors>
+    <contributor>
+      <name>None</name>
+    </contributor>
+  </contributors>
+  <mailingLists>
+    <mailingList>
+      <name>Image.sc Forum</name>
+      <archive>https://forum.image.sc/tag/n5</archive>
+    </mailingList>
+  </mailingLists>
+  <scm>
+    <connection>scm:git:git://github.com/saalfeldlab/n5</connection>
+    <developerConnection>scm:git:git@github.com:saalfeldlab/n5</developerConnection>
+    <tag>HEAD</tag>
+    <url>https://github.com/saalfeldlab/n5</url>
+  </scm>
+  <issueManagement>
+    <system>GitHub</system>
+    <url>https://github.com/saalfeldlab/n5/issues</url>
+  </issueManagement>
+  <ciManagement>
+    <system>GitHub Actions</system>
+    <url>https://github.com/saalfeldlab/n5/actions</url>
+  </ciManagement>
+  <properties>
+    <license.licenseName>bsd_2</license.licenseName>
+    <license.copyrightOwners>Stephan Saalfeld</license.copyrightOwners>
+  </properties>
+
+  <!-- NB: Versions below are the current SNAPSHOTs of the submodules.
+       Replace with released versions to run melt, because pom-scijava's
+       requireReleaseDependencies rule rejects SNAPSHOTs. -->
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5</artifactId>
+        <version>4.0.4-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-factory-spi</artifactId>
+        <version>0.1.0-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-factory</artifactId>
+        <version>0.1.0-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-imglib2</artifactId>
+        <version>8.0.2-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-aws-s3</artifactId>
+        <version>5.1.1-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-blosc</artifactId>
+        <version>2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-google-cloud</artifactId>
+        <version>6.0.2-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-hdf5</artifactId>
+        <version>3.0.1-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-zarr</artifactId>
+        <version>2.0.4-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia</groupId>
+        <artifactId>n5-zstandard</artifactId>
+        <version>2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-universe</artifactId>
+        <version>4.0.0-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-ij</artifactId>
+        <version>5.0.1-alpha</version>
+      </dependency>
+      <dependency>
+        <groupId>org.janelia.saalfeldlab</groupId>
+        <artifactId>n5-viewer_fiji</artifactId>
+        <version>6.2.1-alpha</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+</project>
