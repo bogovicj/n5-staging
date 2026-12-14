@@ -20,6 +20,7 @@
     <module>n5-hdf5</module>
     <module>n5-zarr</module>
     <module>n5-zstandard</module>
+    <module>n5-jpeg</module>
     <module>n5-factory</module>
     <module>n5-universe</module>
     <module>n5-ij</module>

@@ -47,3 +47,7 @@
 	path = n5-factory
 	url = git@github.com:saalfeldlab/n5-factory.git
 	branch = main
+[submodule "n5-jpeg"]
+	path = n5-jpeg
+	url = git@github.com:saalfeldlab/n5-jpeg.git
+	branch = zarr-ext

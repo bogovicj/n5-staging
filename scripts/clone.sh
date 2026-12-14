@@ -15,6 +15,7 @@ repos=(
     saalfeldlab/n5-zarr
     saalfeldlab/n5-factory
     saalfeldlab/n5-factory-spi
+    saalfeldlab/n5-jpeg
     JaneliaSciComp/n5-zstandard
 )
 
